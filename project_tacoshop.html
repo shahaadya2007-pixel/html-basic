@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang ="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name ="author" content="Aadya Shah">
+<meta name="description" content="Recently opened shop in our town!">
+<link rel="icon" href="taco.jpg" type="image/x-icon">
+<title>My Little Taco Shop</title>
+</head>
+<style>
+html{
+    font-size : 22px
+}
+body{
+
+    background-color: #333;
+    color: whitesmoke;
+
+} 
+
+a{
+    color:aliceblue;
+}
+a:visited {
+ color:lightgray;
+}
+
+a:hover , a:active {
+color:#eee;
+}
+th, td, caption {
+    border: 1px solid #333;
+    font-family: 'Courier New', Courier, monospace;
+    border-collapse: separate;
+    padding: 0.5rem;
+}
+</style>
+<body>
+    <header>
+    <h1><strong>Welcome To The Little Taco Shop</strong> </h1>
+    
+ 
+    <nav aria-label="primary navigation">
+    <p>
+    <ul>
+    <li><a href="#about">About LTS</a></li>
+    <li><a href="#menu">Our Menu</a></li>
+    <li><a href="#hours">Store hours</a></li>
+    <li><a href="#contact">Contact us</a></li>
+    </ul>
+    </p>
+    </nav>
+    
+    <figure>
+    <img src="imagessss/tacos.png" alt="Tacos and a drink" title="My Little Taco Shop" width="400" height="267" loading="lazy">
+    <br>
+    <figcaption>Tacos and a drink</figcaption>
+    </figure>
+    <hr>
+    </header>
+
+    <main>
+    <article id="about">
+    <h1>About <abbr title="Little Taco Shop"> LTS </abbr></h1>
+    <p><abbr title="Little Taco Shop">LTS</abbr> was founded in 2022.Our shop was built from a <strong> love of tacos🌮🌮🌮. </strong><br>
+    We hope our shop adds a unique and interesting place to our little town.
+    </p><!--Copy emojis of taco from emojipedia.com-->
+    <section>
+    <aside>
+    <h3>Taco Trivia</h3>
+   
+    <details>
+    <summary>When did tacos first appear in the United States?</summary>
+    <p>
+     Jeffery M.Pilcher,taco historian and professor of history at the University
+     of Minnesota,says the earliest mention of tacos in the United States are in a newspaper from <time datetime="1905">1905</time><br>
+     (Source: <cite><a href="https://www.smithsonianmag.com/arts-culture/where-did-the-taco-come-from-81228162/"target="_blank">Smithsonian Magazine</a></cite>)
+     </p>
+
+    </details>
+    </aside>
+    </section>
+    </article>
+    <hr>
+
+    <article id="menu">
+        <h1>Our Menu</h1>
+        <p>
+        <table>
+        <caption>Our Tacos</caption>
+        <thead>
+        <tr>
+        <th >
+        Tacos
+        </th>
+        <th><abbr title="Quantity">
+        Qty</abbr>
+        </th>
+        <th>Price</th>
+        </tr>
+        </thead>
+        
+        <tbody>
+           <tr>
+        <th rowspan="3">Crunchy</th>
+
+         <td>1</td>
+          <td>$1.50</td>
+                  </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$2.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$3.25</td>
+                    </tr>
+                    <tr>
+                     <th rowspan="3">Soft</th>
+                     <td>1</td>
+                        <td>$2.00</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$4.50</td>
+                    </tr>
+
+        </tbody>
+
+        <tfoot>
+            <tr>
+           <td colspan="3">Chips &amp; Salsa $2</td>
+           </tr>
+        </tfoot>
+    
+        </table>
+        </p>
+
+     <a href="#">Back to the top</a>
+    
+     </article>
+     <hr>
+
+     <article id="hours">
+     <h1>Shop Hours</h1>
+     <section>
+        <p>
+        <figure><img src="imagessss/tacos_tray_400x267.png" alt="tacos tray" width="400" height="267" loading="lazy"></figure>
+        <figcaption>A Tray of Tasty Tacos!</figcaption>
+        </p>
+      <hr>
+     </section>
+     <p> We are open 7 days a week!</p>
+     <p>
+       <dl>
+            <dt>Sunday-Thursday</dt>
+            <dd>11am-9pm</dd>
+            <dt>Friday-Saturday</dt>
+            <dd>11am-11pm</dd>
+        </dl>
+    </p>
+   </article>
+    </main>
+   <hr>
+   <footer>
+    <article id="contact">
+        <section>
+        <h1>Our Contact Form</h1>
+        <form action="https://httpbin.org/get" method="get">
+        <fieldset>
+        <legend>Send Us A Message</legend>
+        <p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="your name" required autofocus>
+        </p>
+       <p>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="your email" required>
+        </p>
+        <p>
+        <label for="phone">Phone:</label>
+    <input type="tel" name="phone" id="phone" placeholder="xxxx"  pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required >
+        </p>
+        <p>
+         <label for="message">Your Message:</label>
+         <br>
+         <textarea name="message" id="message" cols="30" rows="10"
+                            placeholder="Type your message here"></textarea>
+
+        </p>
+        </fieldset>
+       </section>
+       <button type="submit" >Send</button>
+       <button type="reset">Reset</button>
+       </form>  
+       <hr>
+       <section>
+       <h2>Our Location</h2>
+       <address>
+         555 Taco Temptation Lane, Suite T<br>
+                Kansas City, MO 55555-5555
+                <br><br>
+                Phone: <a href="tel:+5555555555">555-555-5555</a>
+       </address>
+       <hr>
+        <p>Copyright &copy; The Little Taco Shop</p>
+        <hr>
+       </section>
+     </article>
+     </footer>
+     </body>
+     </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
